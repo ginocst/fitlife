@@ -3,8 +3,8 @@
 Envía solicitudes consecutivas y simultáneas para comprobar el throttling de API Gateway.
 Ejecutar únicamente contra una API propia o autorizada. Usa solo la librería estándar.
 
-    python3 scripts/probar_rate_limit.py https://URL_API/api/salud
-    python3 scripts/probar_rate_limit.py https://URL_API/api/salud -n 60 -c 20
+    python3 scripts/probar_rate_limit.py https://6v3r9fmlq7.execute-api.us-east-1.amazonaws.com/api/salud
+    python3 scripts/probar_rate_limit.py https://6v3r9fmlq7.execute-api.us-east-1.amazonaws.com/api/salud -n 60 -c 20
 """
 
 import argparse

@@ -3,7 +3,7 @@
 Prueba la API y muestra evidencias de códigos HTTP, JWT, JSON, CRUD y autorización.
 Crea un plan temporal y lo elimina al finalizar. Usa solo la librería estándar.
 
-    python3 scripts/probar_api.py https://URL_API --correo admin@fitlife.cl --socio sofia@live.cl
+    python3 scripts/probar_api.py https://6v3r9fmlq7.execute-api.us-east-1.amazonaws.com --correo admin@fitlife.cl --socio sofia@live.cl
 
 La contraseña se solicita por teclado o se toma de la variable CLAVE_DEMO.
 """

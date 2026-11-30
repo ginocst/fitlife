@@ -7,7 +7,7 @@ Plataforma web para FitLife. Resuelve tres problemas: congestión en el acceso, 
 | Qué                                                  | Dirección                                                 |
 | ---------------------------------------------------- | --------------------------------------------------------- |
 | Sitio (EC2 frontend)                                 | `http://34.194.150.235/`                                  |
-| API (Amazon API Gateway)                             | `https://ID_API.execute-api.us-east-1.amazonaws.com/api/` |
+| API (Amazon API Gateway)                             | `https://6v3r9fmlq7.execute-api.us-east-1.amazonaws.com/api/` |
 | Django Admin (EC2 backend, solo desde IP autorizada) | `http://54.197.181.146/admin/`                            |
 
 ## Arquitectura
