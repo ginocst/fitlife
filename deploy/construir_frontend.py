@@ -4,7 +4,7 @@ Prepara el frontend para producción usando solo la librería estándar.
 
     python3 deploy/construir_frontend.py \
         --api-url https://abc123.execute-api.us-east-1.amazonaws.com \
-        --recursos-url https://MI-BUCKET.s3.us-east-1.amazonaws.com/publico/recursos
+        --recursos-url https://fitlife-eva4.s3.us-east-1.amazonaws.com/publico/recursos
 
 Genera:
     dist/sitio/                HTML y JavaScript con las URL configuradas

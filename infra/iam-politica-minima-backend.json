@@ -5,15 +5,15 @@
       "Sid": "ListarElBucketDeLaAplicacion",
       "Effect": "Allow",
       "Action": ["s3:ListBucket"],
-      "Resource": "arn:aws:s3:::NOMBRE_BUCKET"
+      "Resource": "arn:aws:s3:::fitlife-eva4"
     },
     {
       "Sid": "LeerYEscribirObjetosDeLaAplicacion",
       "Effect": "Allow",
       "Action": ["s3:GetObject", "s3:PutObject", "s3:DeleteObject"],
       "Resource": [
-        "arn:aws:s3:::NOMBRE_BUCKET/publico/*",
-        "arn:aws:s3:::NOMBRE_BUCKET/privado/*"
+        "arn:aws:s3:::fitlife-eva4/publico/*",
+        "arn:aws:s3:::fitlife-eva4/privado/*"
       ]
     }
   ]

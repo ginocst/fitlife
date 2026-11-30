@@ -1,6 +1,6 @@
 [
   {
-    "AllowedOrigins": ["http://IP_FRONTEND", "http://IP_BACKEND"],
+    "AllowedOrigins": ["http://34.194.150.235", "http://54.197.181.146"],
     "AllowedMethods": ["GET", "HEAD"],
     "AllowedHeaders": ["*"],
     "MaxAgeSeconds": 3000
