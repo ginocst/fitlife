@@ -1,0 +1,19 @@
+[Unit]
+Description=Gunicorn para FitLife (backend)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=ubuntu
+Group=www-data
+WorkingDirectory=/home/ubuntu/fitlife/backend
+ExecStart=/home/ubuntu/fitlife/backend/.venv/bin/gunicorn \
+          --workers 2 \
+          --bind unix:/home/ubuntu/fitlife/backend/fitlife.sock \
+          fitlife.wsgi:application
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

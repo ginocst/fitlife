@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aforo en tiempo real | FitLife</title>
+    <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="recursos/css/estilos.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt="" width="34" height="34"> FitLife</a>
+      <nav class="menu" id="menu">
+        <a href="login.html">Iniciar sesión</a>
+        <a class="boton" href="registro.html">Hazte socio</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Aforo en tiempo real</h1>
+      <p class="suave">Se actualiza solo cada 5 segundos. Última actualización: <span id="actualizado">--</span></p>
+      <div class="tablero">
+        <section class="tarjeta">
+          <div class="anillo" id="anillo"><div>
+            <div class="cifra" id="actual">--</div>
+            <div class="suave">de <span id="maximo">--</span> personas</div>
+            <div id="porcentaje" class="suave"></div>
+          </div></div>
+        </section>
+        <section>
+          <div class="cifras">
+            <div class="tarjeta"><div class="n" id="entradas">--</div>entradas hoy</div>
+            <div class="tarjeta"><div class="n" id="denegados">--</div>accesos denegados</div>
+            <div class="tarjeta"><div class="n" id="ms">--</div>ms por validación (promedio)</div>
+            <div class="tarjeta"><div class="n" id="activas">--</div>membresías activas</div>
+          </div>
+          <h2>Clases de hoy</h2>
+          <div class="tabla"><table id="clases"></table></div>
+        </section>
+      </div>
+      <div class="panel separado">
+        <section>
+          <h2>Últimos accesos</h2>
+          <div class="tabla"><table id="accesos"></table></div>
+        </section>
+        <section>
+          <h2>Personas dentro</h2>
+          <p id="dentro" class="suave">--</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="pie">FitLife: control de acceso, membresías y reservas de clases.</footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

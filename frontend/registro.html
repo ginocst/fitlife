@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hazte socio | FitLife</title>
+    <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="recursos/css/estilos.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt="" width="34" height="34"> FitLife</a>
+      <nav class="menu" id="menu">
+        <a href="login.html">Iniciar sesión</a>
+        <a class="boton" href="registro.html">Hazte socio</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Hazte socio</h1>
+      <p class="suave">Crea tu cuenta y paga tu plan en recepción para activar tu acceso.</p>
+      <p id="msg" class="aviso" role="status" hidden></p>
+      <form id="formulario" class="formulario" method="post">
+        <label>Nombre <input name="first_name" autocomplete="given-name" required maxlength="150"></label>
+        <label>Apellido <input name="last_name" autocomplete="family-name" required maxlength="150"></label>
+        <label>Correo <input name="email" type="email" autocomplete="email" required maxlength="254">
+          <span class="ayuda">Con este correo se inicia sesión.</span></label>
+        <label>RUT <input name="rut" required maxlength="12" placeholder="12.345.678-5"></label>
+        <label>Teléfono <input name="telefono" autocomplete="tel" maxlength="20"></label>
+        <label>Contraseña <input name="password" type="password" autocomplete="new-password" required maxlength="128">
+          <span class="ayuda">Mínimo 10 caracteres, no solo números ni una clave común.</span></label>
+        <label>Repite la contraseña <input name="password2" type="password" autocomplete="new-password" required maxlength="128"></label>
+        <button class="boton" type="submit">Crear cuenta</button>
+      </form>
+    </main>
+
+    <footer class="pie">FitLife: control de acceso, membresías y reservas de clases.</footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/registro.js"></script>
+  </body>
+</html>

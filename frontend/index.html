@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FitLife: entrena sin filas</title>
+    <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="recursos/css/estilos.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt="" width="34" height="34"> FitLife</a>
+      <nav class="menu" id="menu">
+        <a href="login.html">Iniciar sesión</a>
+        <a class="boton" href="registro.html">Hazte socio</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Entra con tu QR y reserva tu clase sin filas</h1>
+          <p>Muestra tu código en el torniquete, revisa cuánta gente hay antes de venir y asegura tu cupo
+          en Zumba o HIIT. Si la clase está llena, quedas en lista de espera y subes solo cuando se libera un cupo.</p>
+          <p id="invitacion" hidden>
+            <a class="boton" href="registro.html">Hazte socio</a>
+            <a class="boton secundario" href="login.html">Iniciar sesión</a>
+          </p>
+        </div>
+        <div class="medidor" aria-live="polite">
+          <div>Ocupación del gimnasio ahora</div>
+          <div class="cifra"><span id="porcentaje">--</span>%</div>
+          <div class="barra"><span id="barra"></span></div>
+          <div id="texto-aforo">Consultando...</div>
+        </div>
+      </section>
+      <h2>Planes</h2>
+      <div class="grilla" id="planes"><p class="suave">Cargando planes...</p></div>
+      <p class="suave">Los planes se pagan en recepción; tu membresía se activa en el momento.</p>
+    </main>
+
+    <footer class="pie">FitLife: control de acceso, membresías y reservas de clases.</footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/inicio.js"></script>
+  </body>
+</html>

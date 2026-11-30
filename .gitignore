@@ -8,3 +8,15 @@ __pycache__/
 
 # Archivos estáticos recopilados
 staticfiles/
+
+# Caché local y frontend construido
+.cache/
+dist/
+
+# Socket de Gunicorn
+*.sock
+
+# Llaves, certificados e informes locales
+*.pem
+.scannerwork/
+reportes/

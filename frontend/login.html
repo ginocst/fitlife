@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Iniciar sesión | FitLife</title>
+    <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="recursos/css/estilos.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt="" width="34" height="34"> FitLife</a>
+      <nav class="menu" id="menu">
+        <a href="login.html">Iniciar sesión</a>
+        <a class="boton" href="registro.html">Hazte socio</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Iniciar sesión</h1>
+      <p id="msg" class="aviso" role="status" hidden></p>
+      <form id="formulario" class="formulario" method="post">
+        <label>Correo <input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+        <label>Contraseña <input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+        <button class="boton" type="submit">Entrar</button>
+      </form>
+      <p>¿Aún no eres socio? <a href="registro.html">Crea tu cuenta</a></p>
+    </main>
+
+    <footer class="pie">FitLife: control de acceso, membresías y reservas de clases.</footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

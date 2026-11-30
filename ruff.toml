@@ -1,2 +1,5 @@
+# Ubicación del código Python del backend.
+src = ["backend"]
+
 [lint]
 ignore = ["RUF012"]

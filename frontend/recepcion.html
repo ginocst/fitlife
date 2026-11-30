@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recepción | FitLife</title>
+    <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="recursos/css/estilos.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt="" width="34" height="34"> FitLife</a>
+      <nav class="menu" id="menu">
+        <a href="login.html">Iniciar sesión</a>
+        <a class="boton" href="registro.html">Hazte socio</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Control de acceso</h1>
+      <div class="panel">
+        <section class="tarjeta lector">
+          <!-- Los lectores QR USB actúan como teclado: ingresan el código en este campo y envían Enter. -->
+          <form id="form-lector">
+            <label for="codigo"><strong>Escanea el QR del socio</strong></label>
+            <input id="codigo" name="codigo" autocomplete="off" autofocus maxlength="64" placeholder="Esperando lectura...">
+            <button class="boton" type="submit">Validar</button>
+          </form>
+          <h3>Simular una lectura</h3>
+          <p class="suave">Para pruebas sin lector: elige un socio y su código se envía como si se hubiera escaneado.</p>
+          <select id="simulador" aria-label="Socio a simular"><option value="">Elige un socio...</option></select>
+        </section>
+        <section id="veredicto" class="veredicto" aria-live="assertive">
+          <p class="suave">El resultado de la lectura aparecerá aquí.</p>
+        </section>
+      </div>
+      <h2>Últimos movimientos de hoy</h2>
+      <div class="tabla"><table id="historial"><tr><td class="suave">Sin movimientos.</td></tr></table></div>
+    </main>
+
+    <footer class="pie">FitLife: control de acceso, membresías y reservas de clases.</footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/recepcion.js"></script>
+  </body>
+</html>

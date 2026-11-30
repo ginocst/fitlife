@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi panel | FitLife</title>
+    <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="recursos/css/estilos.css">
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt="" width="34" height="34"> FitLife</a>
+      <nav class="menu" id="menu">
+        <a href="login.html">Iniciar sesión</a>
+        <a class="boton" href="registro.html">Hazte socio</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1 id="saludo">Mi panel</h1>
+      <p id="msg" class="aviso" role="status" hidden></p>
+      <div class="panel">
+        <section class="tarjeta">
+          <h2>Mi membresía</h2>
+          <div id="membresia"><p class="suave">Cargando...</p></div>
+        </section>
+        <section class="tarjeta qr">
+          <h2>Mi código de acceso</h2>
+          <p class="suave">Muéstralo en el torniquete para entrar y para salir.</p>
+          <img id="qr" alt="Código QR de acceso">
+          <code id="codigo"></code>
+        </section>
+      </div>
+      <h2>Mis próximas clases</h2>
+      <div class="tabla"><table id="reservas"></table></div>
+      <p><a href="clases.html">Ver clases disponibles</a></p>
+      <h2>Mis últimos accesos</h2>
+      <div class="tabla"><table id="accesos"></table></div>
+    </main>
+
+    <footer class="pie">FitLife: control de acceso, membresías y reservas de clases.</footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/panel.js"></script>
+  </body>
+</html>
